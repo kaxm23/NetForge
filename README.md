@@ -13,7 +13,7 @@ NetForge is a modular, high‑performance network stress testing framework with 
 
 ---
 
-## ✨ Features
+##  Features
 
 | Attack Method | Engine | Max Throughput (single machine) |
 |---------------|--------|--------------------------------|
