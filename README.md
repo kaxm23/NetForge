@@ -2,9 +2,9 @@
 
 
 
-# ⚡ Stresser – Advanced Network Stress Testing Tool
+# ⚡ NetForge – Advanced Network Stress Testing Tool
 
-Stresser is a modular, high‑performance network stress testing framework with CPU, GPU, and kernel‑bypass attack engines. It supports multiple attack vectors including volumetric UDP floods (Python, Rust, XDP, GPU), HTTP/HTTPS floods (sync, async, Rust), slowloris‑style connection exhaustion, and proxy rotation with Tor circuit switching.
+NetForge is a modular, high‑performance network stress testing framework with CPU, GPU, and kernel‑bypass attack engines. It supports multiple attack vectors including volumetric UDP floods (Python, Rust, XDP, GPU), HTTP/HTTPS floods (sync, async, Rust), slowloris‑style connection exhaustion, and proxy rotation with Tor circuit switching.
 
 > **⚠️ LEGAL WARNING**  
 > This tool is intended **solely** for authorized security assessments, stress testing your own infrastructure, or educational purposes in isolated lab environments.  
