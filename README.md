@@ -92,7 +92,7 @@ cd ..
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Basic UDP Flood (Python)
 ```
