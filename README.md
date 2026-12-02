@@ -42,8 +42,8 @@ NetForge is a modular, high‑performance network stress testing framework with 
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/kaxm23/stresser.git
-cd stresser
+git clone https://github.com/kaxm23/NetForge.git
+cd NetForge
 ```
 ### 2- install DPDK 
 ```
@@ -220,7 +220,7 @@ To bypass per‑IP rate limits using Tor:
 ## 📁 Project Structure
 
 ```
-stresser/
+NetForge/
 ├── attacks/
 │   ├── __init__.py
 │   ├── base.py           # Abstract attack base class
